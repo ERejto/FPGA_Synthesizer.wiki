@@ -1,4 +1,4 @@
-#Welcome to the FPGA_Synthesizer wiki!
+# Welcome to the FPGA_Synthesizer wiki!
 
 Here are a few resources we are using for research:
 
